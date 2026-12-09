@@ -80,7 +80,8 @@ Review your budget and notification settings, then create the budget.
 
 #### Screenshot 1 — AWS Budget setup page showing the budget name, budget amount, and alert thresholds
 
-Add your screenshot here.
+![Budget](screenshots/budget.png)
+![Alerts](screenshots/Alerts.png)
 
 ### Notes
 
@@ -88,7 +89,7 @@ Answer the following in your own words:
 
 **1. Why is it important to set up budget alerts when using an AWS account?**
 
-Write your answer here.
+Setting up budget alerts when using AWS account is important because AWS charges based on the services you use and budget alert will notify me whenever im using a services that charges and to avoid unexpected charges and early warning
 
 ---
 
